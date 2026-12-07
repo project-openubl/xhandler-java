@@ -3,7 +3,7 @@ name: Verify PR title
 # Fails unless the PR title follows Conventional Commits (e.g. `feat(xbuilder): add field`).
 # PRs are squash-merged with the PR title as the commit title. See project-openubl/release-tools README.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, synchronize, reopened]
 
 permissions:

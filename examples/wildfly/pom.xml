@@ -17,8 +17,8 @@
 
     <properties>
         <!--wildfly-->
-        <version.server.bom>42.0.0.Final</version.server.bom>
-        <version.wildfly.maven.plugin>6.2.0.Final</version.wildfly.maven.plugin>
+        <version.server.bom>42.0.1.Final</version.server.bom>
+        <version.wildfly.maven.plugin>6.2.1.Final</version.wildfly.maven.plugin>
     </properties>
 
     <dependencyManagement>
